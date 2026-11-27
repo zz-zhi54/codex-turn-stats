@@ -1,0 +1,12 @@
+{
+  "name": "codex-turn-stats-local",
+  "interface": { "displayName": "会话统计（本地）" },
+  "plugins": [
+    {
+      "name": "codex-turn-stats",
+      "source": { "source": "local", "path": "./plugins/codex-turn-stats" },
+      "category": "Productivity",
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -B \"$PLUGIN_ROOT/hooks/turn_stats.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

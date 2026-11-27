@@ -1,0 +1,10 @@
+{
+  "name": "codex-turn-stats",
+  "version": "0.1.0",
+  "description": "每轮结束时显示最终回复的输出速度、会话累计 token 和会话缓存命中率。",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "会话统计",
+    "shortDescription": "在本轮回复的 Hook stats 中查看用量"
+  }
+}
